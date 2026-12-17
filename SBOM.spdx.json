@@ -2,7 +2,7 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-08-21T13:54:54Z",
+    "created": "2026-12-17T07:51:08Z",
     "creators": [
       "Organization: NXP"
     ],
@@ -30,16 +30,16 @@
       "versionInfo": "isp_sdk_ear_0.1.8",
       "licenseConcluded": "(LicenseRef-babf777f-042b-42df-a5bf-638993427038)",
       "licenseDeclared": "(LicenseRef-babf777f-042b-42df-a5bf-638993427038)",
-      "downloadLocation": "NOASSERTION",
-      "originator": "Organization: ISP SDK",
+      "downloadLocation": "https://github.com/nxp-mcuxpresso/neo_isp",
+      "originator": "Organization: NXP Semiconductors Netherlands B.V.",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---b7b4d7f2-95ac-4480-93c9-ceeee76828c8",
+      "SPDXID": "SPDXRef-package-57cb6576-5301-47b1-923a-b254ae9d7d2d",
       "name": "FreeRTOS Real Time Kernel",
-      "versionInfo": "V11.2.0",
+      "versionInfo": "V11.3.2",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "homepage": "https://sourceforge.net/projects/freertos",
@@ -49,34 +49,34 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "9efdd2bb-848c-4c83-8d9e-f331ba338564",
+          "referenceLocator": "460f2fbd-2d65-44b8-ae0a-ab0a37c8445b",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:amazon:aws-freertos-kernel:11.2.0:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:amazon:aws-freertos-kernel:11.3.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:amazon:freertos:11.2.0:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:amazon:freertos:11.3.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:o:amazon:freertos:11.2.0:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:o:amazon:freertos:11.3.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/freertos/freertos-kernel@V11.2.0",
+          "referenceLocator": "pkg:github/freertos/freertos-kernel@V11.3.2",
           "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---59ed1e41-95fe-4231-9311-7e1409949e31",
+      "SPDXID": "SPDXRef-package-59ed1e41-95fe-4231-9311-7e1409949e31",
       "name": "ISP CCF",
       "versionInfo": "0.4.1",
       "licenseConcluded": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
@@ -88,7 +88,7 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---80bc8847-7305-492a-96e9-bb013c0999b1",
+      "SPDXID": "SPDXRef-package-80bc8847-7305-492a-96e9-bb013c0999b1",
       "name": "Mbed OS",
       "versionInfo": "mbed-os-5.12.0-rc2",
       "licenseConcluded": "Apache-2.0",
@@ -122,12 +122,12 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---e9dfc4b5-4260-4abe-8a28-9c427c713a2e",
+      "SPDXID": "SPDXRef-package-e9dfc4b5-4260-4abe-8a28-9c427c713a2e",
       "name": "zephyrproject-rtos/zephyr",
       "versionInfo": "v1.14.0-rc1",
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
-      "homepage": "https://zephyrproject.org/doc",
+      "homepage": "https://github.com/zephyrproject-rtos",
       "downloadLocation": "NOASSERTION",
       "originator": "Organization: zephyrproject-rtos",
       "supplier": "NOASSERTION",
@@ -169,23 +169,23 @@
     },
     {
       "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
-      "relationshipType": "STATIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---59ed1e41-95fe-4231-9311-7e1409949e31"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
-      "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---80bc8847-7305-492a-96e9-bb013c0999b1"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
       "relationshipType": "DYNAMIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---b7b4d7f2-95ac-4480-93c9-ceeee76828c8"
+      "relatedSpdxElement": "SPDXRef-package-57cb6576-5301-47b1-923a-b254ae9d7d2d"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
+      "relationshipType": "STATIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-59ed1e41-95fe-4231-9311-7e1409949e31"
     },
     {
       "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7---e9dfc4b5-4260-4abe-8a28-9c427c713a2e"
+      "relatedSpdxElement": "SPDXRef-package-80bc8847-7305-492a-96e9-bb013c0999b1"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e04b2008-76b4-4d3b-8f80-28b570b673b7",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-e9dfc4b5-4260-4abe-8a28-9c427c713a2e"
     }
   ]
 }
